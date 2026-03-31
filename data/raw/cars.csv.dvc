@@ -1,0 +1,5 @@
+outs:
+- md5: 09998458b25ced641af21c75dae846b7
+  size: 386140
+  hash: md5
+  path: cars.csv
