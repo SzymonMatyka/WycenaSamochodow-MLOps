@@ -1,0 +1,23 @@
+artifact_path: /home/szymon/PycharmProjects/WycenaSamochow/src/mlruns/1/models/m-2ef030ac29e34a67a88127c3937008f9/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-2ef030ac29e34a67a88127c3937008f9
+model_size_bytes: 1122981
+model_uuid: m-2ef030ac29e34a67a88127c3937008f9
+prompts: null
+run_id: 371ac36141494cd78f7df6fa03816490
+utc_time_created: '2026-03-31 16:02:31.541327'
