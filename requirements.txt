@@ -1,8 +1,7 @@
+fastapi
+uvicorn
 pandas
 scikit-learn
 xgboost
-mlflow
-fastapi
-uvicorn
 pydantic
-evidently
+joblib
