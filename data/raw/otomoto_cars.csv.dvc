@@ -1,0 +1,5 @@
+outs:
+- md5: e7af1a845bc637c1a3f44dddc24f59af
+  size: 160367
+  hash: md5
+  path: otomoto_cars.csv
